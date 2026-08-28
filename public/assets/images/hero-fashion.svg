@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fashionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#002199"/>
+      <stop offset="50%" stop-color="#0033ff"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#d4a017"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="800" fill="url(#fashionGrad)"/>
+  <circle cx="1200" cy="400" r="300" fill="#ffffff" opacity="0.05"/>
+  <circle cx="1350" cy="300" r="200" fill="url(#gold)" opacity="0.1"/>
+  <!-- Fashion Graphic Silhouette -->
+  <g transform="translate(1150, 200)" opacity="0.85">
+    <rect x="0" y="0" width="300" height="420" rx="20" fill="#ffffff" opacity="0.15" stroke="url(#gold)" stroke-width="4"/>
+    <text x="150" y="220" font-family="sans-serif" font-weight="900" font-size="28" fill="#fef08a" text-anchor="middle">HOLIDAY FASHION</text>
+    <text x="150" y="260" font-family="sans-serif" font-weight="700" font-size="16" fill="#ffffff" text-anchor="middle">NEW ARRIVALS</text>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 650" width="100%" height="100%">
+  <defs>
+    <filter id="topShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <g filter="url(#topShadow)">
+    <!-- Main Tee Body -->
+    <path d="M 148 160 Q 200 175 252 160 L 278 185 L 265 240 L 250 230 L 248 340 Q 200 345 152 340 L 150 230 L 135 240 L 122 185 Z" fill="#0033ff"/>
+    <!-- Collar -->
+    <path d="M 175 162 C 185 178 215 178 225 162 C 215 170 185 170 175 162 Z" fill="#00186b"/>
+    <!-- Sleeves stitching -->
+    <path d="M 140 220 L 152 205" stroke="#2563eb" stroke-width="2"/>
+    <path d="M 260 220 L 248 205" stroke="#2563eb" stroke-width="2"/>
+    <!-- Baleno Logo Badge -->
+    <rect x="180" y="215" width="40" height="14" rx="4" fill="#ffffff" opacity="0.9"/>
+    <text x="200" y="225" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#0033ff" text-anchor="middle">BALENO</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/account/page": "/account",
+  "/account/wishlist/page": "/account/wishlist",
+  "/cart/page": "/cart",
+  "/checkout/page": "/checkout",
+  "/gift-agent/page": "/gift-agent",
+  "/page": "/",
+  "/login/page": "/login",
+  "/personal-shopper/page": "/personal-shopper",
+  "/products/[id]/page": "/products/[id]",
+  "/register/page": "/register",
+  "/products/page": "/products",
+  "/search/page": "/search",
+  "/store-locator/page": "/store-locator",
+  "/virtual-look/page": "/virtual-look"
+}

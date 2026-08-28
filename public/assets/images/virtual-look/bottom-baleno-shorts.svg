@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 650" width="100%" height="100%">
+  <defs>
+    <filter id="shortsShadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <g filter="url(#shortsShadow)">
+    <!-- Chino Shorts Body -->
+    <path d="M 148 335 L 252 335 L 260 445 L 210 445 L 200 380 L 190 445 L 140 445 Z" fill="#334155"/>
+    <!-- Belt Loops -->
+    <rect x="165" y="333" width="6" height="12" fill="#475569"/>
+    <rect x="197" y="333" width="6" height="12" fill="#475569"/>
+    <rect x="229" y="333" width="6" height="12" fill="#475569"/>
+    <!-- Hem Stitching -->
+    <line x1="140" y1="440" x2="190" y2="440" stroke="#64748b" stroke-width="2"/>
+    <line x1="210" y1="440" x2="260" y2="440" stroke="#64748b" stroke-width="2"/>
+  </g>
+</svg>

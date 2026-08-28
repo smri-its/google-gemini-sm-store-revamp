@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="32" fill="url(#bgGrad)"/>
+  <circle cx="520" cy="80" r="140" fill="#ffffff" opacity="0.08"/>
+  <circle cx="80" cy="520" r="180" fill="#ffffff" opacity="0.05"/>
+  <g transform="translate(300, 260)" text-anchor="middle">
+    <rect x="-180" y="-120" width="360" height="240" rx="24" fill="#ffffff" opacity="0.15" stroke="#ffffff" stroke-width="2"/>
+    <text y="-10" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="28" font-weight="900" fill="#ffffff">LEVI'S 501</text>
+    <text y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#ffffff" opacity="0.9">Original Straight Denim</text>
+    <rect x="-70" y="65" width="140" height="32" rx="16" fill="#0033ff"/>
+    <text y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="900" fill="#ffffff">SHOPEE MALL</text>
+  </g>
+</svg>

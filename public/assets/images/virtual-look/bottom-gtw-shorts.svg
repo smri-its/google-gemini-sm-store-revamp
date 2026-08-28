@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 650" width="100%" height="100%">
+  <defs>
+    <filter id="gtwShortsShadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <g filter="url(#gtwShortsShadow)">
+    <!-- High-waist Shorts Body -->
+    <path d="M 150 270 L 250 270 L 262 410 L 212 410 L 200 350 L 188 410 L 138 410 Z" fill="#0284c7"/>
+    <!-- Frayed Hem -->
+    <path d="M 138 410 Q 163 415 188 410 M 212 410 Q 237 415 262 410" stroke="#e0f2fe" stroke-width="3" stroke-dasharray="3,3"/>
+    <!-- Buttons -->
+    <circle cx="200" cy="285" r="4" fill="#fef08a"/>
+    <circle cx="200" cy="305" r="4" fill="#fef08a"/>
+    <circle cx="200" cy="325" r="4" fill="#fef08a"/>
+  </g>
+</svg>

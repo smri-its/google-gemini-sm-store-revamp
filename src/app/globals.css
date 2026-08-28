@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --holiday-blue: #0033ff;
+  --holiday-blue-dark: #00186b;
+  --holiday-ice: #e0f2fe;
+  --holiday-white: #ffffff;
+  --holiday-silver: #cbd5e1;
+  --holiday-frost: #38bdf8;
+  --holiday-gold: #fef08a;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased font-sans selection:bg-sm-blue selection:text-white;
+  }
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.glass-dark {
+  background: rgba(0, 24, 107, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Ambient Glow Effects */
+.glow-blue {
+  box-shadow: 0 10px 40px -10px rgba(0, 51, 255, 0.25);
+}
+
+.glow-frost {
+  box-shadow: 0 10px 40px -10px rgba(56, 189, 248, 0.3);
+}
+
+/* Spin animation for snowflakes */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 12s linear infinite;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0033ff;
+}

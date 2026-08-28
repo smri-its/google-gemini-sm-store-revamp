@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 650" width="100%" height="100%">
+  <defs>
+    <filter id="hoodieShadow">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <g filter="url(#hoodieShadow)">
+    <!-- Hoodie Base -->
+    <path d="M 142 155 C 170 148 230 148 258 155 L 285 190 L 268 260 L 252 248 L 250 355 Q 200 360 150 355 L 148 248 L 132 260 L 115 190 Z" fill="#1e3a8a"/>
+    <!-- Hood shape -->
+    <path d="M 165 145 C 160 110 240 110 235 145 C 220 155 180 155 165 145 Z" fill="#1e40af"/>
+    <!-- Drawstrings -->
+    <path d="M 188 152 L 186 200" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 212 152 L 214 200" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <!-- Kangaroo Pocket -->
+    <path d="M 165 290 L 235 290 L 245 340 L 155 340 Z" fill="#1d4ed8"/>
+    <!-- SM Youth Graphic -->
+    <text x="200" y="240" font-family="Arial, sans-serif" font-size="14" font-weight="900" fill="#fef08a" text-anchor="middle" letter-spacing="2">SM YOUTH</text>
+  </g>
+</svg>
